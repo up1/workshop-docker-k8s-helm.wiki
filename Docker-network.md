@@ -32,3 +32,31 @@ curl localhost:8080
 curl localhost:8080
 curl localhost:8080
 ```
+
+## Working with docker compose
+
+```
+version: "3"
+services:
+  web:
+    image: somkiat/hello
+
+  reverse-proxy:
+    image: somkiat/reverse-proxy
+    ports:
+      - 8080:8080
+  
+```
+
+Run
+```
+$docker-compose up -d --scale web=3
+$docker-compose ps
+
+// Testing 
+$curl localhost:8080
+$curl localhost:8080
+$curl localhost:8080
+
+$docker-compose down
+```
