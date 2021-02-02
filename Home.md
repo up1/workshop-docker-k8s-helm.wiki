@@ -8,3 +8,6 @@ List of tools and softwares
   * [SuperTest](https://www.npmjs.com/package/supertest)
   * [Postman](https://www.postman.com/)
   * [Newman](https://www.npmjs.com/package/newman)
+  * UI Testing
+    * [Robotframework](https://robotframework.org/)
+    * [Cypress](https://www.cypress.io/)
