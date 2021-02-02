@@ -39,5 +39,6 @@ $docker node ps
 ```
 # Leave node from Swarm
 ```
+$docker stack rm demostack
 $docker swarm leave --force
 ```
