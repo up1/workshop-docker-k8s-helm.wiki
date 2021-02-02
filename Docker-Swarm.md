@@ -3,6 +3,7 @@
 ## Create Cluster
 ```
 $docker swarm init
+$docker swarm init --advertise-addr=<ip of node>
 $docker node ls
 ```
 
@@ -32,5 +33,11 @@ ID             NAME                MODE         REPLICAS   IMAGE                
 rzine25jx77f   demostack_backend   replicated   5/5        somkiat/backend:0.1
 kx25xfsmjm3v   demostack_fronend   replicated   5/5        somkiat/frontend:0.1   *:9999->80/tcp
 oss1wo2pzndr   demostack_mongo     replicated   1/1        somkiat/mongo:0.1
-```
 
+// Containers in all nodes
+$docker node ps
+```
+# Leave node from Swarm
+```
+$docker swarm leave --force
+```
