@@ -1,4 +1,4 @@
-# Workshop
+# Workshop with [Helm](https://helm.sh/docs/intro/using_helm/)
 
 
 ```
@@ -20,3 +20,4 @@ $helm create demo-chart
 │       └── test-connection.yaml
 └── values.yaml
 ```
+
